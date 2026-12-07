@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MAA bridge",
+    "description": "Plays Arknights through MAA's own MaaCore C API: connect the emulator, screencap, append and run MAA tasks such as StartUp, Fight or LinkStart, and read the callback log.",
+    "detail": "docs/DETAIL.md"
+  }
+}
