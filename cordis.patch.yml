@@ -1,0 +1,10 @@
+# cordis.patch.yml — dsh-maa bundle layer
+# installDir 指向 MAA 发行版的副本；不要指向正在被 MAA GUI 使用的目录（两边会抢 adb 与 config）。
+- insert:
+    - id: dsh-maa
+      name: dsh-maa
+      config:
+        installDir: 'D:\dddddds\maa-runtime'
+        address: '127.0.0.1:16384'
+        connectConfig: MuMuEmulator12
+        shotDir: 'D:\dddddds\maa-shots'
