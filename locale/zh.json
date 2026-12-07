@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MAA 明日方舟",
+    "description": "用 MAA 自己的 MaaCore C 接口驱动明日方舟：连接模拟器、截图、追加并运行 MAA 任务（开始唤醒 / 刷关 / 一键长草），并读回执日志。不启动 MAA 界面，也不改它的文件。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
