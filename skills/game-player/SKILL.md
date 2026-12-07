@@ -10,6 +10,9 @@ description: 用 maa_shot / maa_tap / maa_swipe / maa_drag / maa_key 自己玩�
 **工具怎么用**：`references/TOOLS.md` —— 27 个工具按「你想干什么」分组（连接/看/点/拖/批处理/模板/任务/排错），
 开头有「三条铁律」：①PC 端只能看和点不能拖 ②拖拽用 maa_swipe 不用 maa_drag ③点完看「变了 N/40 格」。
 
+**踩过的坑（25 条）**：`references/PITFALLS.md` —— 拖拽/卫戍协议/连接/分辨率/PowerShell 五类，每条都有"现象 → 原因 → 怎么办"。
+前 6 条覆盖 80% 的"点了没反应"，动不了先翻这个。
+
 **接手流程**：`references/QUICKSTART.md` —— `maa_doctor` → `maa_templates` → `maa_switch` 三步就位。
 
 新会话 / 换人接手，**先读 `references/QUICKSTART.md`**：三件事确认 → 连上 → 认屏 → 动手，
